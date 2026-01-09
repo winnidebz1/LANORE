@@ -1,0 +1,397 @@
+/* Homepage Styles */
+
+/* Hero Section */
+.homepage-hero {
+    position: relative;
+    height: 85vh;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.homepage-hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 0;
+}
+
+.homepage-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.4));
+    z-index: 1;
+}
+
+.homepage-hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 800px;
+    padding: 0 var(--spacing-md);
+}
+
+.homepage-hero-title {
+    color: var(--color-white);
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    margin-bottom: var(--spacing-sm);
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+.homepage-hero-subtitle {
+    color: var(--color-white);
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    margin-bottom: var(--spacing-lg);
+    opacity: 0.95;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Philosophy */
+.homepage-philosophy {
+    background-color: var(--color-off-white);
+}
+
+.homepage-philosophy h2 {
+    max-width: 700px;
+    margin: 0 auto var(--spacing-md);
+}
+
+.homepage-philosophy-text {
+    font-size: 1.1rem;
+    line-height: 2;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Categories */
+.homepage-categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.homepage-category-card {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    transition: transform var(--transition-slow);
+}
+
+.homepage-category-card:hover {
+    transform: scale(1.02);
+}
+
+.homepage-category-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.homepage-category-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+}
+
+.homepage-category-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: var(--spacing-lg);
+    color: var(--color-white);
+    z-index: 1;
+}
+
+.homepage-category-content h3 {
+    color: var(--color-white);
+    margin-bottom: 0.5rem;
+}
+
+.homepage-category-content p {
+    color: var(--color-sand);
+    margin-bottom: var(--spacing-sm);
+}
+
+.homepage-category-cta {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    opacity: 0.9;
+}
+
+/* Products */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: var(--spacing-lg);
+}
+
+.homepage-products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.homepage-product-card {
+    text-decoration: none;
+    transition: transform var(--transition-base);
+}
+
+.homepage-product-card:hover {
+    transform: translateY(-4px);
+}
+
+.homepage-product-image-wrapper {
+    position: relative;
+    margin-bottom: var(--spacing-sm);
+}
+
+.homepage-product-image {
+    aspect-ratio: 3/4;
+    background-color: var(--color-bone);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    position: relative;
+}
+
+.homepage-product-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--color-olive);
+    opacity: 0.3;
+    letter-spacing: 0.2em;
+}
+
+.homepage-product-actions {
+    position: absolute;
+    top: var(--spacing-sm);
+    right: var(--spacing-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.homepage-product-card:hover .homepage-product-actions {
+    opacity: 1;
+}
+
+.homepage-product-action-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-white);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+}
+
+.homepage-product-action-btn:hover {
+    background-color: var(--color-charcoal);
+    color: var(--color-white);
+    transform: scale(1.1);
+}
+
+.homepage-product-details {
+    text-align: center;
+}
+
+.homepage-product-name {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--color-charcoal);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.homepage-product-category {
+    font-size: 0.85rem;
+    color: var(--color-olive);
+    margin: 0 0 0.5rem 0;
+}
+
+.homepage-product-price {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-charcoal);
+    margin: 0;
+}
+
+/* Taglines */
+.homepage-taglines {
+    background-color: var(--color-charcoal);
+    color: var(--color-bone);
+}
+
+.homepage-taglines-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-xl);
+}
+
+.homepage-tagline-item {
+    text-align: center;
+}
+
+.homepage-tagline-item h3 {
+    color: var(--color-bone);
+    font-size: 1.75rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.homepage-tagline-item p {
+    color: var(--color-sand);
+    font-size: 1.05rem;
+}
+
+/* Modal */
+.homepage-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 3000;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.homepage-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--color-white);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    max-width: 500px;
+    width: 90%;
+    z-index: 3001;
+    box-shadow: var(--shadow-xl);
+}
+
+.homepage-modal-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--color-charcoal);
+    line-height: 1;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+}
+
+.homepage-modal h3 {
+    margin: 0 0 0.5rem 0;
+}
+
+.homepage-modal-price {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-md);
+}
+
+.homepage-modal-section {
+    margin-bottom: var(--spacing-md);
+}
+
+.homepage-modal-label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+    color: var(--color-charcoal);
+}
+
+.homepage-size-options,
+.homepage-color-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.homepage-size-btn,
+.homepage-color-btn {
+    padding: 0.75rem 1.25rem;
+    background-color: transparent;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    transition: all var(--transition-base);
+}
+
+.homepage-size-btn.active,
+.homepage-color-btn.active {
+    background-color: var(--color-charcoal);
+    color: var(--color-bone);
+    border-color: var(--color-charcoal);
+}
+
+.homepage-size-btn:hover,
+.homepage-color-btn:hover {
+    border-color: var(--color-charcoal);
+}
+
+.homepage-w-full {
+    width: 100%;
+    margin-top: var(--spacing-sm);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .homepage-hero {
+        height: 70vh;
+    }
+
+    .homepage-categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .homepage-products-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: var(--spacing-md);
+    }
+
+    .homepage-taglines-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+}
